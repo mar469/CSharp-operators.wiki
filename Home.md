@@ -4,6 +4,9 @@
 ![Screenshot of the program](http://student.pwsz.elblag.pl/~17824/screenshots/CSharpOperators.png)
 ![Main functions and data binding](http://student.pwsz.elblag.pl/~17824/screenshots/CSharpOperators2.png)
 [Open above image in new window](http://student.pwsz.elblag.pl/~17824/screenshots/CSharpOperators2.png)
+
+***
+
 Supported operations:
 - Logical AND (&)
 - Logical XOR (^)
